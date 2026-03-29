@@ -1,4 +1,4 @@
-## Hi there 👋
+# Hi there, I'm Akshit Bhatia 👋
 
 <!--
 **akshitbhatiaGIT/akshitbhatiaGIT** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,11 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+* 🎓 B.Tech – Computer Science and Engineering (Core)
+* 🏫 VIT Bhopal University
+* 📅 2025-2029
+* 🎓 BS in Data Science and Applications
+* 🏫 IIT Madras
+* 📅 2025-2029
+
+### I'm currently looking to learn and build real-world AI solutions, contribute to hackathons and projects, developing strong problem solving skills.
